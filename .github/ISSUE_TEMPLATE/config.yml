@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Zgłoszenie podatności
+    url: https://github.com/DanacoOfficial/.github/blob/main/SECURITY.md
+    about: Podatności zgłasza się prywatnie, nie w publicznym zgłoszeniu.
+  - name: Wsparcie
+    url: https://github.com/DanacoOfficial/.github/blob/main/SUPPORT.md
+    about: Pytania o użycie i sprawy pozostałe.

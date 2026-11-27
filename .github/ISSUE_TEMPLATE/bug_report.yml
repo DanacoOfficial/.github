@@ -1,0 +1,39 @@
+name: Błąd
+description: Zgłoszenie błędu działania
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Wersja albo rewizja
+      placeholder: "0.1.1 albo 83bcff42"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System i architektura
+      placeholder: "Debian 13 x86_64, Windows 11 arm64"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Kroki odtworzenia
+      description: Polecenia i dane wejściowe, od czystego stanu.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Wynik oczekiwany
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Wynik rzeczywisty
+      description: Komunikaty błędów i dzienniki, bez danych poufnych.
+      render: text
+    validations:
+      required: true
