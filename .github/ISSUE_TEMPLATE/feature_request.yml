@@ -1,21 +1,21 @@
-name: Propozycja zmiany
-description: Nowa funkcja albo zmiana zachowania
+name: Change proposal
+description: A new feature or a change of behavior
 labels: ["enhancement"]
 body:
   - type: textarea
     id: problem
     attributes:
       label: Problem
-      description: Czego dziś nie da się zrobić albo co działa źle.
+      description: What cannot be done today, or what works incorrectly.
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
-      label: Proponowane rozwiązanie
+      label: Proposed solution
     validations:
       required: true
   - type: textarea
     id: alternatives
     attributes:
-      label: Rozważone alternatywy
+      label: Alternatives considered

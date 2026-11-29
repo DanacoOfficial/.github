@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Zgłoszenie podatności
+  - name: Report a vulnerability
     url: https://github.com/DanacoOfficial/.github/blob/main/SECURITY.md
-    about: Podatności zgłasza się prywatnie, nie w publicznym zgłoszeniu.
-  - name: Wsparcie
+    about: Vulnerabilities are reported privately, not in a public issue.
+  - name: Support
     url: https://github.com/DanacoOfficial/.github/blob/main/SUPPORT.md
-    about: Pytania o użycie i sprawy pozostałe.
+    about: Questions about usage and other matters.

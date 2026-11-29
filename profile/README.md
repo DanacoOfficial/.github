@@ -3,75 +3,66 @@
 <!-- https://github.com/DanacoOfficial | support@danaco-group.pl -->
 <div align="center">
 
+<img src="banner.png" alt="Danaco Group" width="100%">
+
 # Danaco Official
 
-**Technologia Danaco Group** — oprogramowanie, platformy i narzędzia AI tworzone przez Danaco Holding Group sp. z o.o.
+**Danaco Group technology**: software, platforms and AI tools built by Danaco Holding Group sp. z o.o.
 
-[www.danaco-group.pl](https://www.danaco-group.pl) · support@danaco-group.pl · Cieszyn, Polska
+[www.danaco-group.pl](https://www.danaco-group.pl) · support@danaco-group.pl · Cieszyn, Poland
 
 </div>
 
 ---
 
-## Kim jesteśmy
+## Who we are
 
-Danaco Official to organizacja technologiczna **Danaco Group**, polsko-estońskiej grupy kapitałowej działającej w pięciu obszarach: hotelarstwie premium, technologii i legal-tech, nieruchomościach, mediach oraz organizacjach branżowych. Technologię grupy rozwija marka **Danaco Core**.
+Danaco Official is the technology organization of **Danaco Group**, a Polish-Estonian capital group active in five areas: premium hospitality, technology and legal-tech, real estate, media, and industry organizations. The group's technology is developed under the **Danaco Core** brand.
 
-| Poziom | Spółka | Siedziba |
+| Level | Company | Registered office |
 |---|---|---|
-| Apex inwestycyjny | Danaco Investment EstCo OÜ | Tallinn, Estonia |
-| Holding operacyjny i właściciel oprogramowania | Danaco Holding Group sp. z o.o. | Cieszyn, Polska |
+| Investment apex | Danaco Investment EstCo OÜ | Tallinn, Estonia |
+| Operating holding and software owner | Danaco Holding Group sp. z o.o. | Cieszyn, Poland |
 
-Zasada, która porządkuje nasze produkty, pochodzi z legal-tech: **człowiek decyduje, system wspiera**. Agenci AI wykonują pracę, a decyzje, zatwierdzenia i odpowiedzialność pozostają po stronie człowieka.
+The rule that shapes our products comes from legal-tech: **the human decides, the system supports**. AI agents do the work; decisions, approvals and responsibility remain with people.
 
-## Produkty
+## Products
 
-| Produkt | Przeznaczenie |
+| Product | Purpose |
 |---|---|
-| **Danaco Code** | Środowisko pracy z agentami AI: aplikacja terminalowa (CLI), pakiet narzędzi MCP, narzędzia natywne i lokalne maszyny wirtualne oraz brama usług z logowaniem kontem Danaco. |
-| **Danaco Nexus** | Platforma aplikacji Danaco: przeglądarka Nexus One, Nexus Mail, Nexus Home i usługi wspólne. |
-| **Danaco Console** | Aplikacja desktopowa do równoległej pracy z kilkoma modelami AI: rdzeń w Go, interfejs w TypeScripcie, powłoka Tauri 2. |
-| **Danaco e-Kancelaria** | Legal-tech dla kancelarii ([e-kancelaria.app](https://e-kancelaria.app)) z silnikiem rozumowania prawniczego Danaco Core, który wskazuje źródło każdego wniosku. |
-| **Danaco Too** | Osobisty asystent: Android, Windows, rozszerzenie przeglądarki i wspólny rdzeń. |
-| **[Nurt](https://github.com/DanacoOfficial/danaco-nurt)** | Otwarty język poleceń dla plików, procesów i gita, z dziennikiem zmian i cofaniem każdej operacji. Linux, Windows i macOS. |
+| **Danaco Code** | Workspace for AI agents: terminal application (CLI), MCP tool package, native tools and local virtual machines, and a service gateway with Danaco account sign-in. |
+| **Danaco Nexus** | Danaco application platform: the Nexus One browser, Nexus Mail, Nexus Home and shared services. |
+| **Danaco Console** | Desktop application for working with several AI models in parallel: Go core, TypeScript interface, Tauri 2 shell. |
+| **Danaco e-Kancelaria** | Legal-tech for law firms ([e-kancelaria.app](https://e-kancelaria.app)) with the Danaco Core legal reasoning engine, which cites the source of every conclusion. |
+| **Danaco Too** | Personal assistant: Android, Windows, browser extension and a shared core. |
+| **[Nurt](https://github.com/DanacoOfficial/danaco-nurt)** | Open command language for files, processes and git, with a change journal and undo for every operation. Linux, Windows and macOS. |
 
-## Otwarte oprogramowanie
+## Open source
 
-| Repozytorium | Opis | Technologia |
+| Repository | Description | Technology |
 |---|---|---|
-| [danaco-nurt](https://github.com/DanacoOfficial/danaco-nurt) | Nurt: jeden język dla plików, procesów i gita; każda zmiana trafia do dziennika i daje się cofnąć. Biblioteka `nurt-lib` z interfejsem C oraz wiązania dla Go, Pythona, Node.js, Javy i .NET. | Rust |
+| [danaco-nurt](https://github.com/DanacoOfficial/danaco-nurt) | Nurt: one language for files, processes and git; every change goes to a journal and can be undone. The `nurt-lib` library with a C interface and bindings for Go, Python, Node.js, Java and .NET. | Rust |
 
-Pozostałe repozytoria organizacji są prywatne.
+The other repositories of the organization are private.
 
-## Jak pracujemy
+## How we work
 
-| Obszar | Standard |
+| Area | Standard |
 |---|---|
-| Rewizje | [Conventional Commits 1.0.0](https://www.conventionalcommits.org/pl/v1.0.0/), podpis zgodności [DCO 1.1](https://developercertificate.org/), rewizje podpisane kryptograficznie |
-| Wersje | [Semantic Versioning 2.0.0](https://semver.org/lang/pl/); każde wydanie z sumami SHA-256 i podpisem OpenPGP |
-| Gałęzie | trunk-based development: krótkie gałęzie, scalanie do `main` wyłącznie przez pull request po zielonym CI |
-| Jakość | testy na każdej wspieranej platformie, analiza statyczna, kontrola zależności i licencji |
-| Bezpieczeństwo | Dependabot we wszystkich repozytoriach; CodeQL i skanowanie sekretów z blokadą wysyłki w repozytoriach publicznych; prywatne zgłaszanie podatności |
-| Infrastruktura | serwery i dane w Unii Europejskiej, u dostawców z uznanymi certyfikatami |
+| Commits | [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/), [DCO 1.1](https://developercertificate.org/) sign-off, cryptographically signed commits |
+| Versions | [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html); every release with SHA-256 sums and an OpenPGP signature |
+| Branches | `main` and `release-*` are protected: changes arrive only by pull request; work branches are unprotected. `main` equals the current release, and the next release is merged into `main` when it is published |
+| Quality | tests on every supported platform, static analysis, dependency and license checks |
+| Security | Dependabot in all repositories; CodeQL and secret scanning with push protection in public repositories; private vulnerability reporting |
+| Infrastructure | servers and data in the European Union, with providers holding recognized certifications |
 
-## Współpraca
+## Collaboration
 
-- **Błędy i propozycje zmian:** zgłoszenie (Issues) w repozytorium projektu, według szablonu.
-- **Podatności:** wyłącznie prywatnie, przez zakładkę **Security → Report a vulnerability** w repozytorium albo na support@danaco-group.pl. Zasady i terminy: [SECURITY.md](https://github.com/DanacoOfficial/.github/blob/main/SECURITY.md).
-- **Wkład w kod:** [CONTRIBUTING.md](https://github.com/DanacoOfficial/.github/blob/main/CONTRIBUTING.md) i [kodeks postępowania](https://github.com/DanacoOfficial/.github/blob/main/CODE_OF_CONDUCT.md).
-- **Współpraca biznesowa i inwestorska:** [www.danaco-group.pl](https://www.danaco-group.pl).
+- **Bugs and change proposals:** an issue in the project repository, using the template.
+- **Vulnerabilities:** privately only, through **Security → Report a vulnerability** in the repository or at support@danaco-group.pl. Rules and timelines: [SECURITY.md](https://github.com/DanacoOfficial/.github/blob/main/SECURITY.md).
+- **Code contributions:** [CONTRIBUTING.md](https://github.com/DanacoOfficial/.github/blob/main/CONTRIBUTING.md) and the [code of conduct](https://github.com/DanacoOfficial/.github/blob/main/CODE_OF_CONDUCT.md).
+- **Business and investor relations:** [www.danaco-group.pl](https://www.danaco-group.pl).
 
 ---
 
-<details>
-<summary><b>English</b></summary>
-
-**Danaco Official** is the technology organization of **Danaco Group**, a Polish-Estonian capital group active in premium hospitality, technology and legal-tech, real estate, media and industry organizations. The software is owned by Danaco Holding Group sp. z o.o. (Cieszyn, Poland); the investment apex is Danaco Investment EstCo OÜ (Tallinn, Estonia).
-
-Our guiding rule comes from legal-tech: *the human decides, the system supports*. Products: **Danaco Code** (AI agent CLI, MCP tools, native tools and API gateway), **Danaco Nexus** (application platform), **Danaco Console** (desktop workspace for several AI models), **Danaco e-Kancelaria** (legal-tech with source-traceable legal reasoning), **Danaco Too** (personal assistant) and **[Nurt](https://github.com/DanacoOfficial/danaco-nurt)**, our open-source command language for files, processes and git with a journal and undo for every operation.
-
-We use Conventional Commits, DCO sign-off, signed commits and releases, Semantic Versioning and trunk-based development. Report vulnerabilities privately via **Security → Report a vulnerability** or at support@danaco-group.pl.
-
-</details>
-
-<sub>© 2026 Danaco Holding Group sp. z o.o. Wszelkie prawa zastrzeżone, o ile licencja repozytorium nie stanowi inaczej.</sub>
+<sub>© 2026 Danaco Holding Group sp. z o.o. All rights reserved, unless the repository license states otherwise.</sub>
