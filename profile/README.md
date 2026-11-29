@@ -52,7 +52,8 @@ The other repositories of the organization are private.
 |---|---|
 | Commits | [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/), [DCO 1.1](https://developercertificate.org/) sign-off, cryptographically signed commits |
 | Versions | [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html); every release with SHA-256 sums and an OpenPGP signature |
-| Branches | `main` and `release-*` are protected: changes arrive only by pull request; work branches are unprotected. `main` equals the current release, and the next release is merged into `main` when it is published |
+| Branches | `main` carries the current release and quick fixes; work goes by topic pull requests into `release-X.Y.Z`; `main` and `release-*` accept changes only by pull request |
+| Builds and tests | locally by the author while working; on GitHub only when a release branch is merged into `main` and on manual dispatch, never on pushes or on pull requests into a release branch |
 | Quality | tests on every supported platform, static analysis, dependency and license checks |
 | Security | Dependabot in all repositories; CodeQL and secret scanning with push protection in public repositories; private vulnerability reporting |
 | Infrastructure | servers and data in the European Union, with providers holding recognized certifications |
