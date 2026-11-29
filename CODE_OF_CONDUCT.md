@@ -1,17 +1,17 @@
-# Kodeks postępowania
+# Code of conduct
 
-Organizacja Danaco Official stosuje [Contributor Covenant 2.1](https://www.contributor-covenant.org/pl/version/2/1/code_of_conduct/).
+The Danaco Official organization applies the [Contributor Covenant 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/).
 
-## Zobowiązanie
+## Pledge
 
-Uczestnicy projektów zapewniają środowisko wolne od nękania niezależnie od wieku, budowy ciała, niepełnosprawności, pochodzenia etnicznego, cech płciowych, tożsamości i ekspresji płciowej, poziomu doświadczenia, wykształcenia, statusu społeczno-ekonomicznego, narodowości, wyglądu, rasy, religii oraz tożsamości i orientacji seksualnej.
+Participants in our projects provide a harassment-free environment for everyone, regardless of age, body size, disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
 
-## Standardy
+## Standards
 
-Wymagane: rzeczowa i uprzejma komunikacja, szacunek dla odmiennych opinii, przyjmowanie konstruktywnej krytyki, odpowiedzialność za własne błędy.
+Expected: factual and courteous communication, respect for differing opinions, acceptance of constructive criticism, responsibility for one's own mistakes.
 
-Niedopuszczalne: treści o charakterze seksualnym, obraźliwe komentarze i ataki osobiste, nękanie publiczne i prywatne, publikowanie cudzych danych bez zgody, inne zachowania nieodpowiednie w środowisku zawodowym.
+Unacceptable: sexualized content, insulting comments and personal attacks, public or private harassment, publishing others' private information without consent, other conduct inappropriate in a professional setting.
 
-## Egzekwowanie
+## Enforcement
 
-Naruszenia zgłasza się na support@danaco-group.pl z tematem `[conduct]`. Zgłoszenia są rozpatrywane poufnie. Konsekwencje według wytycznych Contributor Covenant 2.1: upomnienie, ostrzeżenie, czasowy zakaz udziału, stały zakaz udziału.
+Violations are reported to support@danaco-group.pl with the subject `[conduct]`. Reports are handled confidentially. Consequences follow the Contributor Covenant 2.1 guidelines: correction, warning, temporary ban, permanent ban.

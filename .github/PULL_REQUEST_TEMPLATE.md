@@ -1,18 +1,18 @@
-## Cel
+## Goal
 
-<!-- Jaki problem rozwiązuje zmiana; odnośnik do zgłoszenia: Closes #N -->
+<!-- The problem the change solves; link to the issue: Closes #N -->
 
-## Zmiana
+## Change
 
-<!-- Co i jak zmieniono -->
+<!-- What was changed and how -->
 
-## Sprawdzenie
+## Verification
 
-<!-- Polecenia i wyniki testów; platformy -->
+<!-- Commands and test results; platforms -->
 
-## Lista kontrolna
+## Checklist
 
-- [ ] Komunikaty rewizji według Conventional Commits 1.0.0
-- [ ] Każda rewizja ma `Signed-off-by` (DCO 1.1)
-- [ ] Testy dodane albo zaktualizowane
-- [ ] Dokumentacja zaktualizowana
+- [ ] Commit messages follow Conventional Commits 1.0.0
+- [ ] Every commit has `Signed-off-by` (DCO 1.1)
+- [ ] Tests added or updated
+- [ ] Documentation updated

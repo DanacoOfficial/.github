@@ -1,39 +1,39 @@
-name: Błąd
-description: Zgłoszenie błędu działania
+name: Bug report
+description: Report incorrect behavior
 labels: ["bug"]
 body:
   - type: input
     id: version
     attributes:
-      label: Wersja albo rewizja
-      placeholder: "0.1.1 albo 83bcff42"
+      label: Version or commit
+      placeholder: "0.1.3 or 83bcff42"
     validations:
       required: true
   - type: input
     id: system
     attributes:
-      label: System i architektura
+      label: System and architecture
       placeholder: "Debian 13 x86_64, Windows 11 arm64"
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Kroki odtworzenia
-      description: Polecenia i dane wejściowe, od czystego stanu.
+      label: Steps to reproduce
+      description: Commands and input data, starting from a clean state.
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: Wynik oczekiwany
+      label: Expected result
     validations:
       required: true
   - type: textarea
     id: actual
     attributes:
-      label: Wynik rzeczywisty
-      description: Komunikaty błędów i dzienniki, bez danych poufnych.
+      label: Actual result
+      description: Error messages and logs, without confidential data.
       render: text
     validations:
       required: true

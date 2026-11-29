@@ -1,23 +1,23 @@
-# Polityka bezpieczeństwa
+# Security policy
 
-## Zgłaszanie podatności
+## Reporting a vulnerability
 
-Podatności nie zgłasza się w publicznych zgłoszeniach (Issues), dyskusjach ani PR.
+Vulnerabilities are not reported in public issues, discussions or pull requests.
 
-1. W repozytorium, którego dotyczy podatność: **Security → Report a vulnerability** (prywatne zgłoszenie do opiekunów).
-2. Gdy repozytorium nie ma tej opcji: wiadomość na support@danaco-group.pl z tematem `[security] <repozytorium>`.
+1. In the affected repository: **Security → Report a vulnerability** (a private report to the maintainers).
+2. When the repository does not offer this option: an e-mail to support@danaco-group.pl with the subject `[security] <repository>`.
 
-Zgłoszenie zawiera: wersję albo rewizję, system, kroki odtworzenia, skutek i ewentualną propozycję poprawki.
+A report contains: the version or commit, the system, the steps to reproduce, the impact and, optionally, a proposed fix.
 
-## Terminy
+## Timelines
 
-| Etap | Termin |
+| Stage | Timeline |
 |---|---|
-| Potwierdzenie otrzymania | 3 dni robocze |
-| Ocena i klasyfikacja wagi (CVSS 4.0) | 10 dni roboczych |
-| Poprawka podatności krytycznych i wysokich | 30 dni |
-| Ujawnienie (advisory i CVE) | po wydaniu poprawki, w uzgodnieniu ze zgłaszającym |
+| Acknowledgement of receipt | 3 business days |
+| Assessment and severity rating (CVSS 4.0) | 10 business days |
+| Fix of critical and high vulnerabilities | 30 days |
+| Disclosure (advisory and CVE) | after the fix is released, agreed with the reporter |
 
-## Wspierane wersje
+## Supported versions
 
-Poprawki bezpieczeństwa obejmują najnowsze wydanie każdego projektu. Wersje wspierane danego projektu określa jego własny plik `SECURITY.md`.
+Security fixes cover the latest release of each project. The supported versions of a project are stated in its own `SECURITY.md`.
