@@ -3,9 +3,10 @@
 <!-- https://github.com/DanacoOfficial | support@danaco-group.pl -->
 <div align="center">
 
-<img src="banner.png" alt="Danaco Group" width="100%">
-
-# Danaco Official
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
+  <img src="banner.png" alt="Danaco Official: software, digital platforms and AI technologies" width="100%">
+</picture>
 
 **Danaco Group technology**: software, platforms and AI tools built by Danaco Holding Group sp. z o.o.
 
