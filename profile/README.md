@@ -36,13 +36,13 @@ The rule that shapes our products comes from legal-tech: **the human decides, th
 | **Danaco Console** | Desktop application for working with several AI models in parallel: Go core, TypeScript interface, Tauri 2 shell. |
 | **Danaco e-Kancelaria** | Legal-tech for law firms ([e-kancelaria.app](https://e-kancelaria.app)) with the Danaco Core legal reasoning engine, which cites the source of every conclusion. |
 | **Danaco Too** | Personal assistant: Android, Windows, browser extension and a shared core. |
-| **[Nurt](https://github.com/DanacoOfficial/danaco-nurt)** | Open command language for files, processes and git, with a change journal and undo for every operation. Linux, Windows and macOS. |
+| **[Danaco Nurt](https://nurt.danaco-group.pl/)** | Command shell and language where every change can be undone, built for people and AI agents. Linux, Windows and macOS. Website and documentation: [nurt.danaco-group.pl](https://nurt.danaco-group.pl/). |
 
 ## Open source
 
 | Repository | Description | Technology |
 |---|---|---|
-| [danaco-nurt](https://github.com/DanacoOfficial/danaco-nurt) | Nurt: one language for files, processes and git; every change goes to a journal and can be undone. The `nurt-lib` library with a C interface and bindings for Go, Python, Node.js, Java and .NET. | Rust |
+| [danaco-nurt](https://github.com/DanacoOfficial/danaco-nurt) | Danaco Nurt: a command shell and language where every change goes to a journal and can be undone. The `nurt-lib` library with a C interface and bindings for Go, Python, Node.js, Java and .NET. Website: [nurt.danaco-group.pl](https://nurt.danaco-group.pl/). | Rust |
 
 The other repositories of the organization are private.
 
