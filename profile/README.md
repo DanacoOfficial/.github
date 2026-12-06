@@ -97,9 +97,9 @@ Up-to-date figures and the complete repository catalog are published daily on th
 | Change flow | Trunk-based development on `main`; short-lived branches; pull requests merged only through the merge queue; direct and forced pushes to `main` are blocked by rulesets |
 | Commits | [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/) with [DCO 1.1](https://developercertificate.org/) sign-off |
 | Versions | [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html), `v<version>` tags and a changelog entry for every release |
-| Verification | Formatting, static analysis and secret scanning before every commit; unit tests before every push; complete test, contract, dependency and build checks on every pull request |
+| Verification | All checks run on Danaco infrastructure, not on GitHub: formatting, static analysis and secret scanning before every commit; unit tests before every push; the Danaco verification engine with complete test, contract, dependency and build checks before every merge and release |
 | Releases | Each release is an immutable build of one pushed commit; staging receives it first, production receives the same build by promotion; rollback switches a pointer |
-| Security | Dependabot alerts and security updates in every repository; secret scanning with push protection, CodeQL and private vulnerability reporting in public repositories; verified domain `danaco-group.pl` |
+| Security | Dependabot alerts and security updates in every repository; secret scanning with push protection and private vulnerability reporting in public repositories; verified domain `danaco-group.pl` |
 | Infrastructure | Servers and data in the European Union; configuration of the servers maintained as code |
 
 ## Collaboration
