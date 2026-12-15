@@ -31,13 +31,22 @@ supports**. Automated agents perform the work; decisions, approvals and accounta
 | Investment holding | Danaco Investment EstCo OÜ | Tallinn, Estonia |
 | Operating holding and owner of the software | Danaco Holding Group Sp. z o.o. | Cieszyn, Poland |
 
+## Source code and licensing
+
+The source code of Danaco products is proprietary and kept in private repositories. The public repositories of
+the products listed below are product pages: description in English and Polish, documentation, architecture
+overview, brand materials, security policy and discussions. Danaco Nurt is the exception: it is open source under
+the Apache License 2.0 and accepts contributions.
+
+Subscriptions, commercial licences, source code licences and purchase of a project: support@danaco-group.pl.
+
 ## Engineering at a glance
 
 Figures as of December 2026, taken from the default branches of the organization repositories.
 
 | Indicator | Value |
 |---|---|
-| Repositories | 24, most of them multi-language monorepositories |
+| Repositories | private source repositories, mostly multi-language monorepositories; public product pages and Danaco Nurt |
 | Commits on default branches | more than 23,000 |
 | Commits in the last 90 days | more than 10,000, with more than 700 pull requests |
 | Principal languages | TypeScript, Python, Rust, Go, JavaScript, Kotlin, C++, SQL, Shell |
@@ -104,11 +113,14 @@ Up-to-date figures and the complete repository catalog are published daily on th
 
 ## Collaboration
 
-- **Defects and change proposals:** an issue in the repository of the product, using the template.
+- **Questions and ideas:** the Discussions of the product page.
+- **Defects and change proposals:** an issue in the product page of the product, using the template.
 - **Vulnerabilities:** privately only, through **Security → Report a vulnerability** in the repository or at
   support@danaco-group.pl. Rules and response times: [SECURITY.md](https://github.com/DanacoOfficial/.github/blob/main/SECURITY.md).
-- **Contributions:** [CONTRIBUTING.md](https://github.com/DanacoOfficial/.github/blob/main/CONTRIBUTING.md) and the
+- **Contributions:** code contributions are accepted in [Danaco Nurt](https://github.com/DanacoOfficial/danaco-nurt)
+  under [CONTRIBUTING.md](https://github.com/DanacoOfficial/.github/blob/main/CONTRIBUTING.md) and the
   [code of conduct](https://github.com/DanacoOfficial/.github/blob/main/CODE_OF_CONDUCT.md).
+- **Sales and licences:** support@danaco-group.pl.
 - **Business and investor relations:** [www.danaco-group.pl](https://www.danaco-group.pl).
 
 ---
