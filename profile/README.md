@@ -63,7 +63,6 @@ Up-to-date figures and the complete repository catalog are published daily on th
 |---|---|
 | [danaco-code-cli](https://github.com/DanacoOfficial/danaco-code-cli) | Danaco Code: terminal application and SDK of the Danaco agent runtime for Linux and Windows. |
 | [danaco-code-mcp](https://github.com/DanacoOfficial/danaco-code-mcp) | Single MCP server with grouped native tools, project verification engine and repository provisioning. |
-| [danaco-api-gateway](https://github.com/DanacoOfficial/danaco-api-gateway) | Service gateway: Danaco account sign-in, model provider keys and routing to backend services. |
 | [danaco-nurt](https://github.com/DanacoOfficial/danaco-nurt) | Danaco Nurt: typed command language and shell in Rust in which every change is journaled and can be undone; `nurt-lib` with a C interface and bindings for Go, Python, Node.js, Java and .NET. Documentation: [nurt.danaco-group.pl](https://nurt.danaco-group.pl/). |
 | [danaco-console](https://github.com/DanacoOfficial/danaco-console) | Desktop application for parallel work with several AI models: Go core, TypeScript interface, Tauri 2 shell. |
 | [danaco-programs](https://github.com/DanacoOfficial/danaco-programs) | Catalog of the programs available to agents on Danaco servers: registry, skills and commands. |
