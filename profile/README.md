@@ -23,9 +23,6 @@ technology, an AI agent runtime with its developer tooling, multi-application pl
 systems. The organization owns the complete lifecycle of each product, from architecture and interface contracts
 to verification, release engineering and production operations on servers located in the European Union.
 
-The governing principle of every product originates in legal technology: **the human decides, the system
-supports**. Automated agents perform the work; decisions, approvals and accountability remain with people.
-
 | Level | Company | Registered office |
 |---|---|---|
 | Investment holding | Danaco Investment EstCo OÜ | Tallinn, Estonia |
