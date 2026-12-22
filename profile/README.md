@@ -65,7 +65,6 @@ Up-to-date figures and the complete repository catalog are published daily on th
 | [danaco-code-mcp](https://github.com/DanacoOfficial/danaco-code-mcp) | Single MCP server with grouped native tools, project verification engine and repository provisioning. |
 | [danaco-nurt](https://github.com/DanacoOfficial/danaco-nurt) | Danaco Nurt: typed command language and shell in Rust in which every change is journaled and can be undone; `nurt-lib` with a C interface and bindings for Go, Python, Node.js, Java and .NET. Documentation: [nurt.danaco-group.pl](https://nurt.danaco-group.pl/). |
 | [danaco-console](https://github.com/DanacoOfficial/danaco-console) | Desktop application for parallel work with several AI models: Go core, TypeScript interface, Tauri 2 shell. |
-| [danaco-programs](https://github.com/DanacoOfficial/danaco-programs) | Catalog of the programs available to agents on Danaco servers: registry, skills and commands. |
 
 ### Application platforms
 
@@ -92,8 +91,6 @@ Up-to-date figures and the complete repository catalog are published daily on th
 
 | Repository | Scope |
 |---|---|
-| [danaco-diagnostic](https://github.com/DanacoOfficial/danaco-diagnostic) | Server diagnostics: resources, services, backups, scheduled tasks and alerts. |
-| [danaco-standards-monitor](https://github.com/DanacoOfficial/danaco-standards-monitor) | Compliance monitor for the standards of Danaco agents and servers. |
 | [danaco-pilot](https://github.com/DanacoOfficial/danaco-pilot) | Core of the e-Administrator with its skills. |
 | [danaco-repository-template](https://github.com/DanacoOfficial/danaco-repository-template) | Template from which every Danaco repository is created: documents, workflows, hooks and working rules. |
 
