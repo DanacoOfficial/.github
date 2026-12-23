@@ -69,7 +69,7 @@ Up-to-date figures and the complete repository catalog are published daily on th
 |---|---|
 | [danaco-nexus-1.0](https://github.com/DanacoOfficial/danaco-nexus-1.0) | Danaco Nexus 1.0: Nexus One browser, Nexus Mail, Nexus Home identity service, cloud storage and the shared platform. |
 | [danaco-nexus-2.0](https://github.com/DanacoOfficial/danaco-nexus-2.0) | Danaco Nexus 2.0: applications, platform services, interface contracts and end-to-end test suites. |
-| [danaco-nexus-pulse](https://github.com/DanacoOfficial/danaco-nexus-pulse) | Real-time voice assistant with voice-reactive animation, voice and text conversations and internet access. |
+| [danaco-nexus-ziko](https://github.com/DanacoOfficial/danaco-nexus-ziko) | Real-time voice assistant with voice-reactive animation, voice and text conversations and internet access. |
 | [danaco-mail](https://github.com/DanacoOfficial/danaco-mail) | Mail application: core, group features and web client. |
 | [danaco-lynx](https://github.com/DanacoOfficial/danaco-lynx) | Browser application with its AI service. |
 | [danaco-aio](https://github.com/DanacoOfficial/danaco-aio) | Multi-tenant operating platform for communication, work and tools: NestJS, React, Electron. |
