@@ -96,7 +96,7 @@ Up-to-date figures and the complete repository catalog are published daily on th
 | Area | Standard |
 |---|---|
 | Repository layout | One repository per product; monorepository layout by project profile: `apps/`, `services/`, `packages/`, `contracts/`, `databases/`, `deploy/`, `tests/`, `docs/` |
-| Change flow | Trunk-based development on `main`; short-lived branches; pull requests merged only through the merge queue; direct and forced pushes to `main` are blocked by rulesets |
+| Change flow | Short-lived branches; `main` is the last release and changes only through a pull request with no required approvals; one pull request is one commit (squash); `main` cannot be deleted and release tags `v*` cannot be changed or deleted |
 | Commits | [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/) with [DCO 1.1](https://developercertificate.org/) sign-off |
 | Versions | [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html), `v<version>` tags and a changelog entry for every release |
 | Verification | All checks run on Danaco infrastructure, not on GitHub: formatting, static analysis and secret scanning before every commit; unit tests before every push; the Danaco verification engine with complete test, contract, dependency and build checks before every merge and release |
