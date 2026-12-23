@@ -1,2 +1,17 @@
-# Code owners of the repository; the rules of the organization do not require their review or approval of a pull request.
+# Copyright (c) 2026 Danaco Official | Danaco Holding Group Sp. z o.o. All rights reserved.
+# Use is subject to license terms: see the LICENSE file or https://www.danaco-group.pl
+# https://github.com/DanacoOfficial | support@danaco-group.pl
+#
+# Module:           .github/CODEOWNERS
+# Responsibility:   Names the code owners; the rules of the repository do not require their review or approval of a pull request.
+# Dependencies:     none
+# Author:           Danaco Official
+# Version:          0.1.0, 2026-12-23
+# License:          see the LICENSE file or https://www.danaco-group.pl
+
+# Code owners: named here; the rules of the repository do not require their review or approval of a pull request.
 * @DanacoGroup
+
+# Copyright (c) 2026 Danaco Official | Danaco Holding Group Sp. z o.o. All rights reserved.
+# Use is subject to license terms: see the LICENSE file or https://www.danaco-group.pl
+# Support: support@danaco-group.pl
