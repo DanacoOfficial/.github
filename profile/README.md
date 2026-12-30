@@ -30,26 +30,29 @@ to verification, release engineering and production operations on servers locate
 
 ## Source code and licensing
 
-The source code of Danaco products is proprietary and kept in private repositories. The public repositories of
-the products listed below are product pages: description in English and Polish, documentation, architecture
-overview, brand materials, security policy and discussions. Danaco Nurt is the exception: it is open source under
-the Apache License 2.0 and accepts contributions.
+The source code of Danaco products is proprietary and kept in the private repositories of the organization Danaco
+Code. The public repositories of the products listed below are product pages: description in English and Polish,
+documentation, architecture overview, brand materials, security policy and discussions.
+
+The repository of Danaco Nurt also publishes the releases, the full documentation, the examples, the integrations and
+the libraries for other languages. The program is free of charge for private and commercial use under the Danaco Nurt
+License 1.0; its source code is closed. The libraries, integrations and examples are under the Apache License 2.0.
 
 Subscriptions, commercial licences, source code licences and purchase of a project: support@danaco-group.pl.
 
 ## Engineering at a glance
 
-Figures as of December 2026, taken from the default branches of the organization repositories.
+Figures as of December 2026, taken from the default branches of the source repositories in both organizations.
 
 | Indicator | Value |
 |---|---|
-| Repositories | private source repositories, mostly multi-language monorepositories; public product pages and Danaco Nurt |
-| Commits on default branches | more than 23,000 |
-| Commits in the last 90 days | more than 10,000, with more than 700 pull requests |
-| Principal languages | TypeScript, Python, Rust, Go, JavaScript, Kotlin, C++, SQL, Shell |
+| Source repositories | 25, of which 21 combine four or more languages; every product has a public page |
+| Commits on default branches | more than 25,000 |
+| Commits in the last 90 days | more than 14,000, with more than 2,000 pull requests |
+| Principal languages | Python, Rust, TypeScript, HTML, JavaScript, Go, Shell, CSS, C++, Kotlin |
 | Release model | immutable releases, staging and production promotion, one-step rollback |
 
-Up-to-date figures and the complete repository catalog are published daily on the
+Up-to-date figures and the product catalog are published daily on the
 [profile of the founder](https://github.com/DanacoGroup).
 
 ## Product portfolio
@@ -74,6 +77,7 @@ Up-to-date figures and the complete repository catalog are published daily on th
 | [danaco-lynx](https://github.com/DanacoOfficial/danaco-lynx) | Browser application with its AI service. |
 | [danaco-aio](https://github.com/DanacoOfficial/danaco-aio) | Multi-tenant operating platform for communication, work and tools: NestJS, React, Electron. |
 | [danaco-too](https://github.com/DanacoOfficial/danaco-too) | Personal assistant for Android, Windows and the browser with a shared core. |
+| [danaco-hotels](https://github.com/DanacoOfficial/danaco-hotels) | Hotel platform for Imperis Hotels: brand website, direct booking, property management, channel manager, CRM and a guest app for Android. |
 
 ### Legal technology
 
@@ -110,8 +114,9 @@ Up-to-date figures and the complete repository catalog are published daily on th
 - **Defects and change proposals:** an issue in the product page of the product, using the template.
 - **Vulnerabilities:** privately only, through **Security → Report a vulnerability** in the repository or at
   support@danaco-group.pl. Rules and response times: [SECURITY.md](https://github.com/DanacoOfficial/.github/blob/main/SECURITY.md).
-- **Contributions:** code contributions are accepted in [Danaco Nurt](https://github.com/DanacoOfficial/danaco-nurt)
-  under [CONTRIBUTING.md](https://github.com/DanacoOfficial/.github/blob/main/CONTRIBUTING.md) and the
+- **Contributions:** corrections of the documentation, the libraries, the integrations and the examples of
+  [Danaco Nurt](https://github.com/DanacoOfficial/danaco-nurt) are proposed in an issue, under its
+  [CONTRIBUTING.md](https://github.com/DanacoOfficial/danaco-nurt/blob/main/CONTRIBUTING.md) and the
   [code of conduct](https://github.com/DanacoOfficial/.github/blob/main/CODE_OF_CONDUCT.md).
 - **Sales and licences:** support@danaco-group.pl.
 - **Business and investor relations:** [www.danaco-group.pl](https://www.danaco-group.pl).
